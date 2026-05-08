@@ -1,0 +1,9 @@
+{
+  "name": "team-task-manager",
+  "version": "1.0.0",
+  "description": "Full-stack Task Manager",
+  "scripts": {
+    "build": "cd frontend && npm install && npx vite build && cd ../backend && npm install && npm run build",
+    "start": "cd backend && npm start"
+  }
+}
